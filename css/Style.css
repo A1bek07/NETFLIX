@@ -1,0 +1,105 @@
+body {
+  background-color: rgb(74, 7, 7);
+  background-image: url(https://analyticsindiamag.com/wp-content/uploads/2019/05/apps.55787.9007199266246365.687a10a8-4c4a-4a47-8ec5-a95f70d8852d.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.main {
+  padding: 10px 50px;
+  border-radius: 20px;
+  width: 350px;
+  height: 630px;
+  margin: 100px auto;
+  background: rgba(0, 0, 1, 0.658);
+}
+
+.main input {
+  padding-left: 20px;
+  margin-bottom: 20px;
+  width: 300px;
+  height: 52px;
+  background: none;
+  border: 1px solid rgba(218, 214, 214, 0.311);
+  border-radius: 3px;
+  color: white;
+}
+.main button {
+  margin: 6px 0 0 0;
+  width: 320px;
+  height: 26px;
+  font-size: 12px;
+  border-radius: 3px;
+  background: rgb(250, 9, 9);
+  border: 0.5px solid black;
+}
+
+.btn2 button {
+  width: 320px;
+  height: 26px;
+  font-size: 12px;
+  border-radius: 3px;
+  background: rgba(73, 74, 74, 0.77);
+  border: 05px solid black;
+  color: white;
+  margin-bottom: 10px;
+}
+
+h3 {
+  font-size: 48px;
+  color: white;
+}
+h5 {
+  color: white;
+  text-align: center;
+  font-weight: 100;
+  margin-top: 13px;
+  margin-bottom: 5px;
+}
+
+p {
+  color: white;
+}
+.main a {
+  margin-left: 120px;
+  color: white;
+  font-size: 13px;
+  font-weight: 100;
+}
+.inpchek input {
+  width: 20px;
+  display: flex;
+  text-align: center;
+  gap: 10px;
+}
+.inpchek input {
+  width: 20px;
+}
+
+h6 {
+  color: white;
+}
+
+h4 {
+  margin-top: -10px;
+  color: rgba(255, 255, 255, 0.765);
+  font-size: 14px;
+  font-weight: 200;
+}
+
+h4 span {
+  color: rgb(255, 255, 255);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+p {
+  color: rgba(255, 255, 255, 0.488);
+  font-size: 12px;
+}
+
+.a a {
+  color: blue;
+  margin-left: -1px;
+}
